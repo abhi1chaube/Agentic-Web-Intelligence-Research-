@@ -1,0 +1,12 @@
+.env
+.venv/
+__pycache__/
+.pytest_cache/
+*.py[cod]
+webmind.db
+chroma/
+frontend/node_modules/
+frontend/dist/
+frontend/.vercel/
+frontend/tsconfig.tsbuildinfo
+

@@ -1,0 +1,12 @@
+[
+  {
+    "question": "How does asyncio run concurrent tasks?",
+    "expected_source": "docs.python.org/3/library/asyncio",
+    "ground_truth_snippet": "asyncio is a library to write concurrent code using the async/await syntax"
+  },
+  {
+    "question": "What is FastAPI's support for asynchronous path operations?",
+    "expected_source": "fastapi.tiangolo.com/async",
+    "ground_truth_snippet": "FastAPI supports asynchronous code using async and await"
+  }
+]

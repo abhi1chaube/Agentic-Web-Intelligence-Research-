@@ -1,0 +1,136 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="820" viewBox="0 0 1440 820" role="img" aria-labelledby="title description">
+  <title id="title">WebMind AI research workflow</title>
+  <desc id="description">Web sources are safely fetched, extracted, chunked, and indexed in SQL and ChromaDB. Questions use hybrid retrieval and a LangGraph workflow to produce cited answers and research reports.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f7f7ff"/>
+      <stop offset="1" stop-color="#eef6ff"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#7857e8"/>
+      <stop offset="1" stop-color="#4b77e8"/>
+    </linearGradient>
+    <filter id="shadow" x="-15%" y="-15%" width="130%" height="140%">
+      <feDropShadow dx="0" dy="8" stdDeviation="10" flood-color="#26335b" flood-opacity=".09"/>
+    </filter>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto">
+      <path d="M0 0 10 5 0 10Z" fill="#8c91ae"/>
+    </marker>
+    <style>
+      .title{font:700 34px Inter,Segoe UI,Arial,sans-serif;fill:#202340}
+      .subtitle{font:400 16px Inter,Segoe UI,Arial,sans-serif;fill:#6c718d}
+      .step{font:700 11px Inter,Segoe UI,Arial,sans-serif;letter-spacing:1.3px;fill:#777c9a}
+      .card-title{font:700 17px Inter,Segoe UI,Arial,sans-serif;fill:#252844}
+      .body{font:400 13px Inter,Segoe UI,Arial,sans-serif;fill:#686e89}
+      .chip{font:600 11px Inter,Segoe UI,Arial,sans-serif;fill:#5d54a8}
+      .arrow-label{font:600 11px Inter,Segoe UI,Arial,sans-serif;fill:#898eaa}
+      .icon{font:700 15px Inter,Segoe UI,Arial,sans-serif;fill:#fff}
+    </style>
+  </defs>
+  <rect width="1440" height="820" rx="26" fill="url(#bg)"/>
+  <circle cx="1330" cy="85" r="190" fill="#dce4ff" opacity=".34"/>
+  <circle cx="65" cy="770" r="165" fill="#e4e1ff" opacity=".38"/>
+
+  <text x="64" y="76" class="title">From web pages to cited research</text>
+  <text x="64" y="108" class="subtitle">WebMind AI indexes your sources, finds relevant evidence, and checks citations before answering.</text>
+  <rect x="1190" y="52" width="184" height="34" rx="17" fill="#fff" opacity=".9"/>
+  <circle cx="1210" cy="69" r="5" fill="#45b889"/>
+  <text x="1223" y="73" class="chip">Evidence-first workflow</text>
+
+  <text x="64" y="158" class="step">01  BUILD A SOURCE LIBRARY</text>
+  <text x="64" y="476" class="step">02  ASK, RETRIEVE, AND REASON</text>
+
+  <!-- Ingestion row -->
+  <g filter="url(#shadow)">
+    <rect x="64" y="181" width="276" height="215" rx="18" fill="#fff"/>
+    <rect x="370" y="181" width="276" height="215" rx="18" fill="#fff"/>
+    <rect x="676" y="181" width="276" height="215" rx="18" fill="#fff"/>
+    <rect x="982" y="181" width="394" height="215" rx="18" fill="#fff"/>
+  </g>
+  <path d="M340 288h22" stroke="#8c91ae" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <path d="M646 288h22" stroke="#8c91ae" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <path d="M952 288h22" stroke="#8c91ae" stroke-width="2.5" marker-end="url(#arrow)"/>
+
+  <circle cx="96" cy="219" r="17" fill="url(#accent)"/><text x="91" y="224" class="icon">1</text>
+  <text x="124" y="225" class="card-title">Public web sources</text>
+  <text x="88" y="264" class="body">Add article and reference URLs</text>
+  <text x="88" y="285" class="body">to an isolated workspace.</text>
+  <rect x="88" y="322" width="184" height="30" rx="8" fill="#f3f1ff"/>
+  <text x="103" y="341" class="chip">Multiple URLs supported</text>
+  <text x="88" y="375" class="body">HTTP(S) pages only</text>
+
+  <circle cx="402" cy="219" r="17" fill="url(#accent)"/><text x="397" y="224" class="icon">2</text>
+  <text x="430" y="225" class="card-title">Safe ingestion</text>
+  <text x="394" y="264" class="body">Validate public addresses and</text>
+  <text x="394" y="285" class="body">redirects, then fetch and extract.</text>
+  <rect x="394" y="322" width="225" height="30" rx="8" fill="#eef8f4"/>
+  <text x="409" y="341" style="font:600 11px Inter,Segoe UI,Arial,sans-serif;fill:#368667">Timeout and response-size limits</text>
+  <text x="394" y="375" class="body">Trafilatura + HTML fallback</text>
+
+  <circle cx="708" cy="219" r="17" fill="url(#accent)"/><text x="703" y="224" class="icon">3</text>
+  <text x="736" y="225" class="card-title">Prepare and index</text>
+  <text x="700" y="264" class="body">Deduplicate, split into chunks,</text>
+  <text x="700" y="285" class="body">and create local or provider vectors.</text>
+  <rect x="700" y="322" width="225" height="30" rx="8" fill="#f0f5ff"/>
+  <text x="715" y="341" style="font:600 11px Inter,Segoe UI,Arial,sans-serif;fill:#496bb1">FastEmbed or Gemini embeddings</text>
+  <text x="700" y="375" class="body">Source and section metadata retained</text>
+
+  <circle cx="1014" cy="219" r="17" fill="url(#accent)"/><text x="1009" y="224" class="icon">4</text>
+  <text x="1042" y="225" class="card-title">Workspace knowledge store</text>
+  <text x="1018" y="276" class="body">SQL database</text>
+  <text x="1195" y="276" class="body">ChromaDB</text>
+  <rect x="1018" y="291" width="154" height="54" rx="10" fill="#f5f3ff"/>
+  <text x="1034" y="314" class="chip">Sources + chunks</text>
+  <text x="1034" y="332" class="body">Chats and run history</text>
+  <rect x="1195" y="291" width="151" height="54" rx="10" fill="#eff5ff"/>
+  <text x="1210" y="314" style="font:600 11px Inter,Segoe UI,Arial,sans-serif;fill:#496bb1">Vector index</text>
+  <text x="1210" y="332" class="body">Per workspace</text>
+  <text x="1018" y="375" class="body">SQLite by default · PostgreSQL supported</text>
+
+  <!-- Query row -->
+  <g filter="url(#shadow)">
+    <rect x="64" y="499" width="276" height="215" rx="18" fill="#fff"/>
+    <rect x="370" y="499" width="322" height="215" rx="18" fill="#fff"/>
+    <rect x="722" y="499" width="342" height="215" rx="18" fill="#fff"/>
+    <rect x="1094" y="499" width="282" height="215" rx="18" fill="#fff"/>
+  </g>
+  <path d="M340 606h22" stroke="#8c91ae" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <path d="M692 606h22" stroke="#8c91ae" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <path d="M1064 606h22" stroke="#8c91ae" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <path d="M1179 397v62q0 12-12 12H540q-12 0-12 12v10" fill="none" stroke="#a5a9bf" stroke-width="2" stroke-dasharray="6 6" marker-end="url(#arrow)"/>
+  <text x="794" y="466" class="arrow-label">indexed evidence</text>
+
+  <circle cx="96" cy="537" r="17" fill="url(#accent)"/><text x="91" y="542" class="icon">5</text>
+  <text x="124" y="543" class="card-title">Research question</text>
+  <text x="88" y="582" class="body">Ask for a fact, comparison,</text>
+  <text x="88" y="603" class="body">deep dive, or structured report.</text>
+  <rect x="88" y="640" width="219" height="30" rx="8" fill="#f3f1ff"/>
+  <text x="103" y="659" class="chip">Conversation context retained</text>
+  <text x="88" y="693" class="body">Progress streams to the interface</text>
+
+  <circle cx="402" cy="537" r="17" fill="url(#accent)"/><text x="397" y="542" class="icon">6</text>
+  <text x="430" y="543" class="card-title">Hybrid retrieval</text>
+  <text x="394" y="582" class="body">BM25 keyword + vector search</text>
+  <text x="394" y="603" class="body">are combined with reciprocal-rank</text>
+  <text x="394" y="624" class="body">fusion. Cohere reranking is optional.</text>
+  <rect x="394" y="652" width="176" height="30" rx="8" fill="#eff8f5"/>
+  <text x="409" y="671" style="font:600 11px Inter,Segoe UI,Arial,sans-serif;fill:#368667">Retrieval details exposed</text>
+
+  <circle cx="754" cy="537" r="17" fill="url(#accent)"/><text x="749" y="542" class="icon">7</text>
+  <text x="782" y="543" class="card-title">LangGraph research workflow</text>
+  <text x="746" y="582" class="body">Plan → retrieve → analyze → answer</text>
+  <text x="746" y="603" class="body">→ verify citations and evidence</text>
+  <rect x="746" y="640" width="287" height="30" rx="8" fill="#fff6e9"/>
+  <text x="761" y="659" style="font:600 11px Inter,Segoe UI,Arial,sans-serif;fill:#9b6a2c">Groq · Gemini · explicit demo mode</text>
+  <text x="746" y="693" class="body">Page instructions are treated as untrusted</text>
+
+  <circle cx="1126" cy="537" r="17" fill="url(#accent)"/><text x="1121" y="542" class="icon">8</text>
+  <text x="1154" y="543" class="card-title">Cited output</text>
+  <text x="1118" y="582" class="body">Answers link to the exact</text>
+  <text x="1118" y="603" class="body">supporting passage and source.</text>
+  <rect x="1118" y="640" width="232" height="30" rx="8" fill="#f3f1ff"/>
+  <text x="1133" y="659" class="chip">Reports · summaries · quizzes</text>
+  <text x="1118" y="693" class="body">Inspect evidence in the workspace</text>
+
+  <text x="64" y="773" class="subtitle" style="font-size:12px">A transparent RAG workflow for research assistance. Generated answers should be checked against their linked sources.</text>
+</svg>
